@@ -42,7 +42,7 @@ class commandinterfacetest {
         BufferedReader in = new BufferedReader(new StringReader(String.join("\n", lines)));
         new commandinterface(in, new PrintStream(bytes, true), small, store,
                 new randomplayer(new Random(1))).run();
-        return bytes.toString();
+        return bytes.toString().replace("\r\n", "\n");
     }
 
     /** Column letters and indexes belong together, also after z. */
