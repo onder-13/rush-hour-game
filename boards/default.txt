@@ -1,0 +1,12 @@
+# Two-player Rush Hour board.
+# A = human hero car, B = machine hero car, other letters/digits = neutral cars, . = empty
+size 6 12
+exit A right
+exit B left
+grid
+..C...D..EE.
+AAC...D..F..
+..C.GG...F.H
+.II..J...F.H
+.K...J..L.BB
+.K.MMM..L...

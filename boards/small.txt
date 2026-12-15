@@ -1,0 +1,9 @@
+# A small board for a quick game: move C away, then A can leave.
+size 4 6
+exit A right
+exit B left
+grid
+...C..
+AA.C..
+.D....
+.D..BB
